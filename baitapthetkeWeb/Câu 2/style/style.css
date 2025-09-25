@@ -1,0 +1,32 @@
+.box {
+    border: 2px solid #222;
+    width: 700px;
+    margin: 40px auto;
+    padding: 20px 40px 30px 40px;
+}
+.title {
+    color: #006400;
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.subject {
+    font-weight: bold;
+    text-decoration: underline;
+}
+.chem {
+    color: red;
+}
+.math {
+    color: red;
+}
+.code {
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 120px;
+    font-size: 18px;
+}
+body {
+    font-size: 22px;
+    font-family: 'Times New Roman', Times, serif;
+}

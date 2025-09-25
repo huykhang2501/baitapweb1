@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" type="text/css" href="/style/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-title">Đăng nhập</div>
+        <form id="loginForm" autocomplete="off" onsubmit="return handleLogin(event)">
+            <table>
+                <tr>
+                    <td>Mã người dùng:</td>
+                    <td><input type="text" id="username" name="username" value="ptnhung" required></td>
+                </tr>
+                <tr>
+                    <td>Mật khẩu:</td>
+                    <td><input type="password" id="password" name="password" value="12345678" required></td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="btn-row">
+                        <button type="submit" class="btn-submit">Đồng ý</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <a id="userLink" class="user-link" style="display:none;" href="#">ptnhung</a>
+    </div>
+    <script>
+        function handleLogin(event) {
+            event.preventDefault();
+            var username = document.getElementById('username').value;
+            document.getElementById('userLink').textContent = username;
+            document.getElementById('userLink').style.display = 'block';
+            return false;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #c00;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #c00;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+th {
+    background: #c00;
+    color: #fff;
+    font-size: 18px;
+}
+
+.group {
+    color: #c00;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.group-desc {
+    color: #c00;
+    font-size: 15px;
+    font-weight: normal;
+}

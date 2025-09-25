@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    width: 700px;
+    margin: 30px auto;
+    border: 2px solid #222;
+    background: #fff;
+    padding: 20px 30px 30px 30px;
+}
+
+.poem-container {
+    background: #ffffcc;
+    padding: 20px 10px 20px 10px;
+    border-radius: 5px;
+}
+
+.poem-title {
+    background: #fcd6f7;
+    color: #e23e8a;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0 -10px 15px -10px;
+    padding: 5px 0;
+    letter-spacing: 2px;
+}
+
+.poem-block {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.blue {
+    color: #2b2be0;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+.pink {
+    color: #e23e8a;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+.green {
+    color: #1e8c1e;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #bcbcbc;
+    width: 60%;
+    margin: 15px auto;
+}

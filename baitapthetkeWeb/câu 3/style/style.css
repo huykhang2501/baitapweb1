@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+}
+
+.container {
+    width: 600px;
+    margin: 0 auto;
+    border: 2px solid #99ccff;
+    padding: 20px 0 10px 0;
+}
+
+.title {
+    color: red;
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+ol {
+    text-align: left;
+    margin-left: 60px;
+    font-size: 1.1em;
+}
+
+.section-title {
+    color: orange;
+    font-weight: bold;
+}
+
+.contact {
+    color: blue;
+    margin-top: 20px;
+    font-size: 1em;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}

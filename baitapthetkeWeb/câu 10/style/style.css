@@ -1,0 +1,85 @@
+body {
+    font-family: Times New Roman, serif;
+    background: #fff;
+}
+
+.title {
+    background: #0a1970;
+    color: #fff;
+    text-align: center;
+    font-size: 2.5em;
+    padding: 15px 0 10px 0;
+    font-weight: bold;
+    border-bottom: 3px solid #ccc;
+    letter-spacing: 2px;
+}
+
+.container {
+    display: flex;
+    border: 1px solid #aaa;
+    margin-top: 0;
+    width: 90%;
+    min-height: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sidebar {
+    width: 32%;
+    background: #e6f0fa;
+    padding: 15px 10px 15px 20px;
+    border-right: 1px solid #aaa;
+}
+
+.sidebar ul {
+    list-style-type: square;
+    padding-left: 18px;
+    margin: 0;
+}
+
+.sidebar li {
+    margin-bottom: 7px;
+    font-size: 1.08em;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #0a1970;
+}
+
+.sidebar a:hover {
+    color: #d60000;
+    text-decoration: underline;
+}
+
+.sidebar .active a {
+    color: #d60000;
+    font-weight: bold;
+}
+
+.content {
+    flex: 1;
+    padding: 25px 30px;
+    background: #fff;
+}
+
+.content h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.content h3 {
+    font-size: 1.3em;
+    margin-bottom: 8px;
+    color: #0a1970;
+}
+
+.content b {
+    font-size: 1.1em;
+}
+
+.content p {
+    margin-top: 18px;
+    font-size: 1.1em;
+}

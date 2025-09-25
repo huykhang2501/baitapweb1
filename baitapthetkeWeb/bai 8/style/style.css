@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.container {
+    width: 600px;
+    margin: 30px auto;
+    border: 5px solid #ccc;
+    padding: 20px 30px 30px 30px;
+    background: #fff;
+}
+h2 {
+    color: #669900;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+table {
+    width: 100%;
+    background: #eaffea;
+    border-collapse: collapse;
+}
+td {
+    padding: 8px;
+    border: 1px solid #b2d8b2;
+    font-size: 1em;
+}
+td:first-child {
+    width: 35%;
+}
+input[type="text"], select {
+    width: 98%;
+    padding: 4px;
+    font-size: 1em;
+}
+input[type="radio"] {
+    margin-left: 10px;
+    margin-right: 3px;
+}
+.submit-row {
+    text-align: center;
+    background: #eaffea;
+}
+.success {
+    color: #ff3399;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding-top: 10px;
+}

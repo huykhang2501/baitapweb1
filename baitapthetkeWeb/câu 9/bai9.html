@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký du lịch</title>
+    <link rel="stylesheet" type="text/css" href="/style/style.css">
+</head>
+<body>
+    <div class="container">
+        <form>
+            <h2>Đăng ký du lịch</h2>
+            <table>
+                <tr>
+                    <td class="label">Họ và tên</td>
+                    <td><input type="text" name="hoten" value="Phạm Ngọc Cẩm Đào"></td>
+                </tr>
+                <tr>
+                    <td class="label">Địa chỉ</td>
+                    <td><input type="text" name="diachi" value="227 Nguyễn Văn Cừ"></td>
+                </tr>
+                <tr>
+                    <td class="label">Điện thoại</td>
+                    <td><input type="text" name="dienthoai" value="8351056"></td>
+                </tr>
+                <tr>
+                    <td class="label">Khách Việt Nam</td>
+                    <td><input type="checkbox" name="vn" checked></td>
+                </tr>
+                <tr>
+                    <td class="label">Chọn tour</td>
+                    <td>
+                        <select name="tour">
+                            <option>Buôn mê thuột - Gia lai - Kontum</option>
+                            <option>Đà Lạt - Nha Trang</option>
+                            <option>Huế - Đà Nẵng - Hội An</option>
+                            <option>Hà Nội - Hạ Long - Sapa</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">Phương tiện</td>
+                    <td class="vehicle-options">
+                        <label><input type="radio" name="phuongtien" value="maybay" checked> Máy bay</label>
+                        <label><input type="radio" name="phuongtien" value="xeoto"> Xe ô tô</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <div class="group-box">
+                            <div class="group-title">Số lượng đoàn khách</div>
+                            <span style="color:#357;font-weight:bold;">Người lớn</span>
+                            <input type="text" name="nguoilon" value="6" style="width:40px; text-align:center;">
+                            <span style="color:#357;font-weight:bold;">Trẻ em</span>
+                            <input type="text" name="treem" value="4" style="width:40px; text-align:center;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">Ghi chú thêm</td>
+                    <td>
+                        <textarea name="ghichu">Có 2 trẻ em dưới 6 tuổi
+Có 2 người ăn chay</textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <button type="submit" class="btn">Đồng ý</button>
+                    </td>
+                </tr>
+            </table>
+            <div class="note">Bạn đã đăng ký thành công!!!</div>
+        </form>
+    </div>
+</body>
+</html>
